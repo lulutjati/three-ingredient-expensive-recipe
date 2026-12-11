@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // Three ingredients, restaurant result: patience does the seasoning.
 const entry =
-  "Bone-in chicken thighs, lemon, garlic: cold pan, skin down, untouched 12 minutes till shatter-crisp; flip, baste in fat with lemon and smashed garlic. Serve hot.";
+  "Bone-in chicken thighs, lemon, garlic: cold pan, skin down, untouched 12 minutes till glass-crisp; flip, baste in fat with lemon and smashed garlic. Eat hot.";
 
 const chars = [...entry].length;
 if (chars < 1 || chars > 160) {
